@@ -129,9 +129,21 @@ By changing the name and the position of certain elements and attributes in leve
 
 # Citing and license
 
-If you use ELTE Folksong Corpus, please cite the following article:
+If you use ELTE Folk Song Corpus, please cite the following article:
 
-Horváth Péter – Kundráth Péter – Palkó Gábor 2022. ELTE Népdalkorpusz – magyar népdalok gépileg annotált adatbázisa. In: Tick József – Kokas Károly – Holl András (szerk.): Valós térben – Az online térért: Networkshop 31: országos konferencia. Budapest: HUNGARNET Egyesület. 276-283.
+Horváth Péter – Kundráth Péter – Palkó Gábor 2022. ELTE Népdalkorpusz – magyar népdalok gépileg annotált adatbázisa. In: Tick József – Kokas Károly – Holl András (szerk.): Valós térben – Az online térért: Networkshop 31: országos konferencia. Budapest: HUNGARNET Egyesület. 276-283. https://doi.org/10.31915/NWS.2022.35
+
+If you use the rhyme, rhythm, or meter annotations in the corpus, please cite the following article in addition to the paper listed above:
+
+Horváth, Péter 2026. Detecting Rhyme and Meter in Hungarian Poetry: From Algorithms to Web Tools and Research. Journal of Computational Literary Studies 5: 1-20. https://doi.org/10.48694/jcls.4315
+
+Hungarian-language descriptions of the automatic rhyme and meter detection can be found in the following papers:
+
+Horváth Péter 2021. Két eljárás magyar nyelvű versek metrumának gépi felismertetéséhez. Digitális Bölcsészet 4: 79-103. https://doi.org/10.31400/dh-hun.2021.4.2361
+
+Horváth, Péter 2024 A kanonikus magyar költészet versformakeresője. In: Tick József – Kokas Károly – Holl András (szerk.): Az oktatás, a kutatás és a közgyűjtemények digitális transzformációja felsőfokon : NETWORKSHOP 2024 : 33. Országos Informatikai Konferencia : 2024. április 3-5. Eszterházy Károly Katolikus Egyetem, Eger Budapest: Hungarnet Egyesület. 96–104. 
+
+Horváth Péter 2023. Egy automatikusan generált rímszótár fejlesztése és a magyar kanonikus költészet rímszavainak néhány jellemzője In: Tick József – Kokas Károly – Holl, András (szerk.): Új technológiákkal, új tartalmakkal a jövő digitális transzformációja felé. 32. Networkshop: országos konferencia. Budapest: Hungarnet. 77–84. https://doi.org/10.31915/NWS.2023
 
 The content of the repository is licensed under the [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/) license.
 
